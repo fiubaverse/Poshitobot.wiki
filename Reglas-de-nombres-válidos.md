@@ -2,7 +2,7 @@ Aquí hay que describir una expresión regular para poder validar nombres válid
 
 Por ahora, tenemos esta:
 ```
-([A-Z a-z ñ Ñ]){3,}
+/([A-Z a-z ñ Ñ]){3,}/
 ```
 
 Se puede probar en [regexr](regexr.com/5qb89) con algunos casos de prueba.
